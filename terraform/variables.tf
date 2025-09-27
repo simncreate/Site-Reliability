@@ -1,0 +1,9 @@
+variable "region" { default = "us-east-1" }
+variable "project" { default = "softdrinks-costopt" }
+variable "vpc_cidr" { default = "10.0.0.0/16" }
+variable "public_subnet_cidrs" { default = ["10.0.1.0/24", "10.0.2.0/24"] }
+variable "private_subnet_cidrs" { default = ["10.0.101.0/24", "10.0.102.0/24"] }
+variable "db_username" { default = "dbadmin" }
+variable "db_password" { default = "ChangeMe123!" }
+variable "db_instance_class" { default = "db.t3.small" }
+variable "image_tag" { default = "latest" }
